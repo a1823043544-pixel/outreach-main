@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outreach · Evaluation</title>
+<style>
+*{box-sizing:border-box}
+body{--ink:#122c29;--accent:#096451;--line:#cedbd4;background:#fcfbf8;color:var(--ink);margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1030px,90%);margin:auto;padding:24px 0 50px}
+header,footer,.f{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+header span,footer{color:#48645a;font-size:14px}
+header strong,h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.028em}
+header strong{font-size:28px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.1;margin:44px 0 12px}
+h2{font-size:25px;margin:0 0 8px}
+p{margin:0;max-width:77ch}
+.lead{font-size:19px;max-width:74ch}
+.wrap{overflow:auto;margin:30px 0 0}
+table{width:100%;min-width:806px;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:11px 9px}
+thead th{color:var(--accent);font-size:13px}
+th:first-child{text-align:left}
+tbody th{font-weight:500}
+.f i{width:clamp(88px,10vw,145px);height:8px;background:linear-gradient(to right,var(--accent) var(--v),#dce8e1 var(--v));border-radius:4px}
+tbody tr:first-child{background:#e1efe7}
+tbody tr:hover{background:#e9eee9}
+.note{font-size:14px;margin:12px 0;color:#52695e}
+section{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:35px 0}
+footer{border-top:1px solid var(--line);padding:18px 0;flex-wrap:wrap}
+a{color:var(--accent);text-underline-offset:3px}
+@media(max-width:720px){section{display:block}article+article{margin-top:22px}header span{text-align:right}h1{margin-top:24px}}
+@page{size:A4 landscape;margin:12mm}
+@media print{main{width:100%;padding:0}body{font-size:11pt;print-color-adjust:exact}h1{font-size:28pt;margin-top:18px}.wrap{overflow:visible;margin-top:12px}section{margin:16px 0}th,td{padding:6px}footer{display:none}.lead{font-size:13pt}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Outreach</strong><span>AIT201 &nbsp; / &nbsp; Bank Marketing</span></header>
+<h1>Which customers should the bank call?</h1>
+<p class="lead">Random Forest flagged <b>1,630</b> of 9,043 customers and identified <b>623</b> of the 1,058 subscribers. Gradient Boosting identified 66 more subscribers but flagged 425 more customers.</p>
+<div class="wrap" tabindex="0" role="region" aria-label="Holdout model comparison">
+<table>
+<thead><tr><th scope="col">Model</th><th scope="col">F1 score</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">Accuracy</th><th scope="col">ROC AUC</th><th scope="col">Flagged</th><th scope="col">True positives</th></tr></thead>
+<tbody>
+<tr><th scope="row">Random Forest</th><td><div class="f"><i style="--v:46.3542%"></i>0.4635</div></td><td>38.2%</td><td>58.9%</td><td>84.1%</td><td>0.8012</td><td>1,630</td><td>623</td></tr>
+<tr><th scope="row">SVM</th><td><div class="f"><i style="--v:46.3326%"></i>0.4633</div></td><td>37.6%</td><td>60.3%</td><td>83.7%</td><td>0.7924</td><td>1,696</td><td>638</td></tr>
+<tr><th scope="row">Gradient Boosting</th><td><div class="f"><i style="--v:44.2660%"></i>0.4427</div></td><td>33.5%</td><td>65.1%</td><td>80.8%</td><td>0.8037</td><td>2,055</td><td>689</td></tr>
+<tr><th scope="row">Decision Tree</th><td><div class="f"><i style="--v:44.1643%"></i>0.4416</div></td><td>35.7%</td><td>57.9%</td><td>82.9%</td><td>0.7791</td><td>1,718</td><td>613</td></tr>
+<tr><th scope="row">Naive Bayes</th><td><div class="f"><i style="--v:40.3402%"></i>0.4034</div></td><td>35.3%</td><td>47.1%</td><td>83.7%</td><td>0.7509</td><td>1,411</td><td>498</td></tr>
+<tr><th scope="row">KNN</th><td><div class="f"><i style="--v:32.2449%"></i>0.3224</div></td><td>57.5%</td><td>22.4%</td><td>89.0%</td><td>0.7065</td><td>412</td><td>237</td></tr>
+<tr><th scope="row">Most Frequent Baseline</th><td><div class="f"><i style="--v:0.0000%"></i>0.0000</div></td><td>0.0%</td><td>0.0%</td><td>88.3%</td><td>0.5000</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Rows are ranked by F1 on the same holdout set. Counts use the saved classifications. Changing the dashboard threshold leaves this comparison unchanged.</p>
+<section>
+<article><h2>Why accuracy is misleading</h2>
+<p>Predicting “no” for everyone gives 88.3% accuracy and misses every subscriber. Random Forest and SVM differ by only 0.0002 in F1. A bank with limited call capacity might prefer Random Forest for its higher precision. If missing a subscriber costs more, Gradient Boosting has the highest recall.</p></article>
+<article><h2>What the test can tell us</h2>
+<p>We excluded call duration and fitted preprocessing on 36,168 training rows. A stratified random split (seed 42) estimates performance on similar historical records. It cannot establish whether a call caused a subscription or how the model will perform in a future campaign.</p></article>
+</section>
+<footer><a href="project/outputs/evaluation/model_summary.csv">Full metrics (CSV)</a><a href="project/outputs/evaluation/holdout_predictions.csv">Row-level predictions</a><a href="project/data/processed/metadata.json">Split and features</a><a href="project/docs/prediction.png">Dashboard preview</a><a href="https://doi.org/10.24432/C5K306">UCI Bank Marketing</a></footer>
+</main>
+</body>
+</html>
