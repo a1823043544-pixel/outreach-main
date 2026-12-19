@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Outreach · Term deposits</title>
+    <link rel="stylesheet" href="tokens.css?v=9" />
+    <link rel="stylesheet" href="style.css?v=9" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap mast">
+        <a href="#prediction" class="brand">
+          <svg
+            width="36"
+            height="36"
+            viewBox="0 0 40 40"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.65"
+          >
+            <g transform="rotate(32 20 20)">
+              <ellipse cx="14" cy="20" rx="8.7" ry="16.5" />
+              <ellipse cx="20" cy="20" rx="8.7" ry="16.5" />
+              <ellipse cx="26" cy="20" rx="8.7" ry="16.5" />
+            </g></svg
+          >Outreach<span>Term deposits</span>
+        </a>
+        <nav id="nav" aria-label="Workspace"></nav>
+        <div class="tools">
+          <button
+            class="icon"
+            data-ic="moon"
+            id="theme"
+            aria-label="Switch theme"
+            title="Switch theme"
+          ></button>
+          <button
+            class="icon"
+            data-ic="expand"
+            id="expand"
+            title="Full screen"
+            aria-label="Full screen"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <div id="hint" role="status" hidden></div>
+    <div id="viewport" tabindex="0" role="region" aria-label="Workspace">
+      <main class="wrap">
+        <div class="headline">
+          <div>
+            <h1 id="title">Term deposit prediction</h1>
+            <p id="subtitle"></p>
+          </div>
+          <div id="otherModel"></div>
+        </div>
+        <div role="alert" id="error" hidden></div>
+        <section id="prediction" class="page">
+          <div class="result">
+            <div class="context">
+              <div class="actions">
+                <button
+                  id="edit"
+                  aria-controls="profile"
+                  aria-expanded="false"
+                  aria-label="Edit customer profile"
+                  title="Edit customer profile"
+                >
+                  <i data-ic="person"></i
+                  ><span
+                    ><strong id="summary">Customer</strong
+                    ><small id="status" role="status">Loading model…</small></span
+                  >
+                  <i data-ic="edit"></i>
+                </button>
+                <button
+                  type="button"
+                  id="example"
+                  class="icon"
+                  aria-label="Load example"
+                  title="Load example"
+                >
+                  <i data-ic="shuffle"></i>
+                </button>
+              </div>
+              <div id="mainModel">
+                <label class="select model"
+                  ><i data-ic="model"></i
+                  ><select aria-label="Classifier" id="model"></select
+                  ><i data-ic="down"></i
+                ></label>
+              </div>
+            </div>
+            <article class="instrument">
+              <h2 id="metric">Subscription probability</h2>
+              <div class="reading">
+                <div id="number">—</div>
+                <div class="decision">
+                  <span id="priority">Calculating</span>
+                  <span id="difference"></span>
+                </div>
+              </div>
+              <div id="pinned" hidden>
+                <span id="comparison"></span>
+                <button id="restore" class="link">Restore</button>
+                <button id="clear" class="icon" aria-label="Clear saved scenario" data-ic="x"></button>
+              </div>
+              <div class="distribution">
+                <div class="plot">
+                  <div
+                    class="binlist"
+                    id="bins"
+                    role="img"
+                    aria-label="Distribution of holdout scores"
+                  ></div>
+                  <div id="customer"><span>This customer</span></div>
+                  <div id="marker"></div>
+                  <div id="tip" hidden></div>
+                </div>
+                <div class="rail">
+                  <div class="track">
+                    <b></b><em><output for="cutoff" id="value">50%</output></em>
+                  </div>
+                  <input type="range" id="cutoff" min="10" max="90" value="50" step="1" />
+                </div>
+                <div class="ticks" aria-hidden="true">
+                  <span>0</span><span>.25</span><span>.50</span><span>.75</span><span>1</span>
+                </div>
+              </div>
+              <label for="cutoff" class="threshold">Call threshold</label>
+            </article>
+            <section class="insights" aria-label="Prediction details">
+              <div class="row">
+                <div class="views" role="group" aria-label="Show details for">
+                  <button id="individual" aria-controls="reasons" aria-expanded="false">
+                    Why this score?<i data-ic="down"></i>
+                  </button>
+                  <button id="campaignView" aria-controls="outcomeView" aria-expanded="false">
+                    Campaign results<i data-ic="down"></i>
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  id="pin"
+                  class="link muted"
+                  title="Keep this result while you change the profile"
+                >
+                  <i data-ic="pin"></i><span>Pin prediction</span>
+                </button>
+              </div>
+              <div id="reasons" hidden>
+                <div id="effects"></div>
+                <button class="link" id="explain">SHAP details<i data-ic="out"></i></button>
+              </div>
+              <div id="outcomeView" hidden>
+                <div class="row">
+                  <p id="cohort"></p>
+                  <button
+                    class="link muted"
+                    id="more"
+                    title="How to read the chart"
+                    aria-label="How to read the chart"
+                  >
+                    <i data-ic="info"></i>
+                  </button>
+                </div>
+                <div class="outcomes">
+                  <div><span>Priority calls</span><strong id="selected">—</strong></div>
+                  <div><span>Subscribers reached</span><strong id="captured">—</strong></div>
+                  <div><span>Recall</span><strong id="recall">—</strong></div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <form id="profile" class="panel" tabindex="-1" aria-label="Customer profile" hidden>
+            <div class="row">
+              <h2>Customer profile</h2>
+              <button type="button" class="link muted" id="reset"><i data-ic="reset"></i>Reset</button>
+            </div>
+            <div class="inputs" id="personal"></div>
+            <details id="credit">
+              <summary>
+                <div>Personal &amp; credit details<small id="creditSummary"></small></div>
+                <i data-ic="down"></i>
+              </summary>
+              <div class="inputs" id="background"></div>
+              <div class="switches" id="loans"></div>
+            </details>
+            <details id="timing">
+              <summary>
+                <div>Call details<small id="callSummary"></small></div>
+                <i data-ic="down"></i>
+              </summary>
+              <div class="inputs" id="call"></div>
+              <label class="switch"
+                >Prior contact<input id="history" type="checkbox" role="switch"
+              /></label>
+              <div class="inputs" id="past" hidden></div>
+            </details>
+            <div class="tail">
+              <span id="preview" aria-live="polite"></span>
+              <button type="submit" id="run" class="primary">Done</button>
+            </div>
+          </form>
+        </section>
+        <section class="page" id="models" hidden></section>
+        <section class="page panel" id="impact" hidden></section>
+        <section class="page panel" id="records" hidden></section>
+        <footer id="datasetFooter">
+          <button class="link muted" id="source"><i data-ic="database"></i> UCI Bank Marketing</button>
+          <span id="counts"></span>
+        </footer>
+      </main>
+    </div>
+    <dialog aria-labelledby="modalTitle">
+      <div class="row">
+        <h2 id="modalTitle"></h2>
+        <button class="icon" id="close" data-ic="x" aria-label="Close"></button>
+      </div>
+      <div id="modal"></div>
+    </dialog>
+    <script src="charts.js?v=9"></script>
+    <script src="app.js?v=9"></script>
+  </body>
+</html>
