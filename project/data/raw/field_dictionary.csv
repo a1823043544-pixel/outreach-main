@@ -1,0 +1,20 @@
+field,kind,meaning,handling
+age,numeric,Client age in years,Train median and standard scaling
+job,categorical,Recorded occupation,One-hot; retain unknown
+marital,categorical,Recorded marital category,One-hot
+education,categorical,Recorded education category,One-hot; retain unknown
+default,categorical,Credit default flag,One-hot
+balance,numeric,Average annual account balance in EUR,Retain negative values; train median and scaling
+housing,categorical,Housing loan flag,One-hot
+loan,categorical,Personal loan flag,One-hot
+contact,categorical,Contact channel,One-hot; retain unknown
+day,numeric,Day of month of recorded contact,Assumed planned date known before call; train scaling
+month,categorical,Month of recorded contact,Assumed planned date known; one-hot
+duration,excluded,Completed recorded call length in seconds,Audit and descriptive diagnostic only; excluded from predictions
+campaign,numeric,Current campaign contact count including recorded contact,Assumed known as current scheduled contact ordinal; train scaling
+pdays,numeric,Days since earlier campaign contact with -1 meaning no prior contact,Separate contact flag; sentinel to missing elapsed days; train median and scaling
+previous,numeric,Earlier campaign contact count,Train median and scaling
+poutcome,categorical,Earlier campaign outcome,One-hot; unknown kept and not equated with failure
+y,target,Subscription response yes or no,String labels; yes is positive; never a predictor
+previously_contacted,engineered,Whether pdays indicates an earlier contact,1 for pdays >= 0; 0 for -1; train median and scaling
+source_row_id,audit,One-based data-row position in original CSV,Manifest and alignment only; never a predictor

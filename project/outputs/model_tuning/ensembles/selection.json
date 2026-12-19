@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "mean CV F1 for yes",
+  "train_rows": 36168,
+  "positive_label": "yes",
+  "split_sha256": {
+    "train.csv": "42589556fd6707b964fdd7ddc8cb796065161379e970fcc6ecfb7a3171e0154c",
+    "test.csv": "6394a3d411ef8aad750f2a07be5c7b1313e062d5608eea17ac5b47069c460319"
+  },
+  "versions": {
+    "python": "3.10.11",
+    "sklearn": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "joblib": "1.4.0"
+  },
+  "models": {
+    "Random Forest": {
+      "baseline": {
+        "params": {},
+        "candidate": 0
+      },
+      "class_weighted": {
+        "params": {
+          "class_weight": "balanced"
+        },
+        "candidate": 1
+      },
+      "tuned": {
+        "params": {
+          "class_weight": "balanced",
+          "max_depth": 14,
+          "min_samples_leaf": 5,
+          "n_estimators": 150
+        },
+        "candidate": 8
+      },
+      "cv_f1": 0.45473999035478563
+    },
+    "Gradient Boosting": {
+      "baseline": {
+        "params": {},
+        "candidate": 0
+      },
+      "class_weighted": {
+        "params": {
+          "balanced_sample_weight": true
+        },
+        "candidate": 1
+      },
+      "tuned": {
+        "params": {
+          "balanced_sample_weight": true,
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "min_samples_leaf": 15,
+          "n_estimators": 150
+        },
+        "candidate": 9
+      },
+      "cv_f1": 0.44138174737712366
+    }
+  },
+  "recommended_model": "Random Forest"
+}

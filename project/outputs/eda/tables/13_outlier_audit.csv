@@ -1,0 +1,7 @@
+field,nonmissing_n,iqr_low,iqr_high,outside_iqr_n,action
+age,36168,10.5,70.5,394,flag only; retain
+balance,36168,-1960.375,3464.625,3770,flag only; retain
+day,36168,-11.5,40.5,0,flag only; retain
+campaign,36168,-2.0,6.0,2465,flag only; retain
+pdays,6584,-159.5,620.5,40,flag only; retain
+previous,36168,0.0,0.0,6584,flag only; retain

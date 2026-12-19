@@ -1,0 +1,52 @@
+output_feature,source_field,transform
+age,age,train-median + StandardScaler
+balance,balance,train-median + StandardScaler
+day,day,train-median + StandardScaler
+campaign,campaign,train-median + StandardScaler
+pdays,pdays,train-median + StandardScaler
+previous,previous,train-median + StandardScaler
+previously_contacted,previously_contacted,train-median + StandardScaler
+job_admin.,job,explicit unknown + one-hot
+job_blue-collar,job,explicit unknown + one-hot
+job_entrepreneur,job,explicit unknown + one-hot
+job_housemaid,job,explicit unknown + one-hot
+job_management,job,explicit unknown + one-hot
+job_retired,job,explicit unknown + one-hot
+job_self-employed,job,explicit unknown + one-hot
+job_services,job,explicit unknown + one-hot
+job_student,job,explicit unknown + one-hot
+job_technician,job,explicit unknown + one-hot
+job_unemployed,job,explicit unknown + one-hot
+job_unknown,job,explicit unknown + one-hot
+marital_divorced,marital,explicit unknown + one-hot
+marital_married,marital,explicit unknown + one-hot
+marital_single,marital,explicit unknown + one-hot
+education_primary,education,explicit unknown + one-hot
+education_secondary,education,explicit unknown + one-hot
+education_tertiary,education,explicit unknown + one-hot
+education_unknown,education,explicit unknown + one-hot
+default_no,default,explicit unknown + one-hot
+default_yes,default,explicit unknown + one-hot
+housing_no,housing,explicit unknown + one-hot
+housing_yes,housing,explicit unknown + one-hot
+loan_no,loan,explicit unknown + one-hot
+loan_yes,loan,explicit unknown + one-hot
+contact_cellular,contact,explicit unknown + one-hot
+contact_telephone,contact,explicit unknown + one-hot
+contact_unknown,contact,explicit unknown + one-hot
+month_apr,month,explicit unknown + one-hot
+month_aug,month,explicit unknown + one-hot
+month_dec,month,explicit unknown + one-hot
+month_feb,month,explicit unknown + one-hot
+month_jan,month,explicit unknown + one-hot
+month_jul,month,explicit unknown + one-hot
+month_jun,month,explicit unknown + one-hot
+month_mar,month,explicit unknown + one-hot
+month_may,month,explicit unknown + one-hot
+month_nov,month,explicit unknown + one-hot
+month_oct,month,explicit unknown + one-hot
+month_sep,month,explicit unknown + one-hot
+poutcome_failure,poutcome,explicit unknown + one-hot
+poutcome_other,poutcome,explicit unknown + one-hot
+poutcome_success,poutcome,explicit unknown + one-hot
+poutcome_unknown,poutcome,explicit unknown + one-hot

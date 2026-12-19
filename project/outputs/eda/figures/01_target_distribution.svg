@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="360pt" viewBox="0 0 792 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T02:23:19.447285</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 792 360 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 71.28 309.6 
+L 369.126154 309.6 
+L 369.126154 61.2 
+L 71.28 61.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 84.818462 309.6 
+L 180.897866 309.6 
+L 180.897866 100.703138 
+L 84.818462 100.703138 
+z
+" clip-path="url(#pf6f667ec5b)" style="fill: #a7b4c3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 259.508288 309.6 
+L 355.587692 309.6 
+L 355.587692 281.925434 
+L 259.508288 281.925434 
+z
+" clip-path="url(#pf6f667ec5b)" style="fill: #138a83"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m6cc288bf55" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6cc288bf55" x="132.858164" y="309.6" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: middle" x="132.858164" y="324.198438" transform="rotate(-0 132.858164 324.198438)">no</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m6cc288bf55" x="307.54799" y="309.6" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: middle" x="307.54799" y="324.198438" transform="rotate(-0 307.54799 324.198438)">yes</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="mf4827fdd60" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="309.6" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="313.399219" transform="rotate(-0 64.28 313.399219)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="276.895478" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="280.694697" transform="rotate(-0 64.28 280.694697)">5000</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="244.190956" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="247.990175" transform="rotate(-0 64.28 247.990175)">10000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="211.486435" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="215.285653" transform="rotate(-0 64.28 215.285653)">15000</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="178.781913" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="182.581132" transform="rotate(-0 64.28 182.581132)">20000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="146.077391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="149.87661" transform="rotate(-0 64.28 149.87661)">25000</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="113.372869" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="117.172088" transform="rotate(-0 64.28 117.172088)">30000</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf4827fdd60" x="71.28" y="80.668348" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font: 10px 'DejaVu Sans'; text-anchor: end" x="64.28" y="84.467566" transform="rotate(-0 64.28 84.467566)">35000</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="fill: #17324d; font: 10px 'DejaVu Sans'; text-anchor: middle" x="26.387813" y="185.4" transform="rotate(-90 26.387813 185.4)">Contact records</text>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 71.28 309.6 
+L 71.28 61.2 
+" style="fill: none; stroke: #cad2dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 71.28 309.6 
+L 369.126154 309.6 
+" style="fill: none; stroke: #cad2dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(113.61332 84.127258)">31,937</text>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(111.886836 96.444852)">88.30%</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(291.802521 265.349554)">4,231</text>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(286.576662 277.667148)">11.70%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_14">
+    <text style="fill: #138a83; font: 700 38px 'DejaVu Sans'; text-anchor: start" x="470.393846" y="98.46" transform="rotate(-0 470.393846 98.46)">11.70%</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #17324d; font: 12px 'DejaVu Sans'; text-anchor: start" x="470.393846" y="135.72" transform="rotate(-0 470.393846 135.72)">of training records subscribed</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(470.393846 181.338281)">Always predicting 'no': 88.30% accuracy</text>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(470.393846 197.417102)">but 0% positive recall and 0 positive F1.</text>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(470.393846 213.495922)"/>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(470.393846 229.574742)">Compare precision, recall, F1 and PR-AUC;</text>
+    <text style="fill: #17324d; font: 11px 'DejaVu Sans'" transform="translate(470.393846 245.653562)">keep the holdout prevalence unchanged.</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="fill: #17324d; font: 700 17px 'DejaVu Sans'; text-anchor: start" x="23.76" y="18.317344" transform="rotate(-0 23.76 18.317344)">Most contacts do not convert</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #50647a; font: 10px 'DejaVu Sans'; text-anchor: start" x="23.76" y="27" transform="rotate(-0 23.76 27)">Class imbalance makes accuracy alone an incomplete performance measure.</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #617286; font: 8px 'DejaVu Sans'; text-anchor: start" x="23.76" y="353.52" transform="rotate(-0 23.76 353.52)">UCI bank-full.csv | TRAIN ONLY | n = 36,168 | seed 42 | descriptive associations</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf6f667ec5b">
+   <rect x="71.28" y="61.2" width="297.846154" height="248.4"/>
+  </clipPath>
+ </defs>
+</svg>
